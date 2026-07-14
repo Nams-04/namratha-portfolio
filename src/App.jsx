@@ -3,12 +3,11 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import Hero from './components/Hero.jsx'
 
 function App() {
   return (
-    <div>
-      <h1>Hello, it's me</h1>
-    </div>
+   <Hero />
   )
 }
 export default App
