@@ -6,6 +6,9 @@ import './App.css'
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
+import Experience from './components/Experience.jsx'
+import Projects from './components/Projects.jsx'
+import Credits from './components/Credits.jsx'
 
 function App() {
   return (
@@ -13,6 +16,9 @@ function App() {
     <Nav />
    <Hero />
    <About />
+   <Experience />
+   <Projects />
+   <Credits />
    </>
   )
 }
