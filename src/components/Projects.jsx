@@ -23,12 +23,6 @@ const projects = {
     link: "https://github.com/Nams-04/namratha-portfolio",
     open: "https://gazijarin.com/",
   },
-  "TDSB Homework Management Interface": {
-    desc: "An application created for Toronto District School Board, with a Flask back-end and a Vue front-end.",
-    techStack: "Python (Flask), Vue.js, Bootstrap, SQL",
-    link: "https://github.com/gazijarin/TDSBHomeworkManagement",
-    open: "https://tdsb-app.herokuapp.com/",
-  },
 //   "Adam A.I.": {
 //     desc: "A self-learning A.I. that learns to traverse through a complex maze using the genetic algorithm.",
 //     techStack: "Javascript, HTML / CSS",
