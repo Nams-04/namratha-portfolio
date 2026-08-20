@@ -21,7 +21,7 @@ const projects = {
     desc: "This is the second iteration of my portfolio, designed and rebuilt from the ground up using React and Vite.",
     techStack: "React.js, Vite, Bootstrap",
     link: "https://github.com/Nams-04/namratha-portfolio",
-    open: "https://gazijarin.com/",
+    open: "",
   },
 //   "Adam A.I.": {
 //     desc: "A self-learning A.I. that learns to traverse through a complex maze using the genetic algorithm.",
